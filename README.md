@@ -72,5 +72,5 @@ https://github.com/ulyana-obruadchikova/lab2-decision-modeling/blob/main/photo_c
 https://github.com/ulyana-obruadchikova/lab2-decision-modeling/blob/main/photo_chapter3.png
 
 ### 3.5. Результат работы системы (Пункт 4)
-https://github.com/ulyana-obruadchikova/lab2-comprehensive--/blob/main/photo_lab_system.png
+https://github.com/ulyana-obruadchikova/lab2-decision-modeling/blob/main/photo_lab_system.png
 https://github.com/ulyana-obruadchikova/lab2-comprehensive--/blob/main/photo_report.png
