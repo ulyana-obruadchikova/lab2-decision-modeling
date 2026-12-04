@@ -63,7 +63,7 @@ if !score_n! gtr !best_wsm! (
 https://github.com/ulyana-obruadchikova/lab2-decision-modeling/blob/main/photo_menu.png
 
 ### 3.2. Работа модуля 1 (Выбор редактора)
-https://github.com/ulyana-obruadchikova/lab2-comprehensive--/blob/main/photo_chapter1.png
+https://github.com/ulyana-obruadchikova/lab2-decision-modeling/blob/main/photo_chapter1.png
 
 ### 3.3. Работа модуля 2 (Инспекция кода)
 https://github.com/ulyana-obruadchikova/lab2-comprehensive--/blob/main/photo_chapter2.png
